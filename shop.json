@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T03:50:00+00:00Z",
+  "generated_at": "2026-12-04T03:55:00+00:00Z",
   "current_shop": [
-    "Dino",
-    "Magma",
-    "Magma"
-  ],
-  "next_shop": [
     "Rock",
     "Bismuth",
     "Block"
+  ],
+  "next_shop": [
+    "Bismuth",
+    "Dino",
+    "Rock"
   ]
 }

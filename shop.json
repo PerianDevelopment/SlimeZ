@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T01:40:00+00:00Z",
+  "generated_at": "2027-01-01T01:45:00+00:00Z",
   "current_shop": [
-    "Magma",
+    "Block",
     "Rock",
-    "Rock"
+    "Bismuth"
   ],
   "next_shop": [
-    "Block",
+    "Rock",
     "Rock",
     "Bismuth"
   ]
